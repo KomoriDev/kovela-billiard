@@ -3,14 +3,14 @@
     "id": "com.komoridev.billiard",
     "restype": "quick_app",
     "name": "口袋台球",
-    "description": "口袋台球 | 随时随地，一杆进洞\n\n适配 Xiaomi Vela 设备的台球游戏，支持八球、四球追分和练习，可双人或人机",
+    "description": "## 口袋台球\n\n为小米穿戴设备定制的台球游戏，适配胶囊屏、矩形屏和圆屏。八球、追分、练习三种玩法，可以两人共用一台设备对战，也能和电脑对打。\n\n- **瞄准出杆**：球桌上滑动瞄准，按住蓄力，松手出杆\n- **边缘微调**：沿屏幕边缘的弧形轨道滑动，精细调整方向\n- **三种玩法**：\n  - 八球：分花色，清完本组后打进黑八获胜\n  - 追分：按 1-2-3-9 顺序击球，先到 15 分获胜\n  - 练习：一个人随便打，不计胜负\n- **战绩**：双人和人机对局自动记录\n\n> 💡 **激活：** 在 AstroBox 的 Kovela 插件中输入爱发电订单号即可激活。iOS 上小米运动健康会和 AstroBox 抢占手环的蓝牙连接：请打开 iPhone「设置」，找到「小米运动健康」，关闭其中的「蓝牙」权限，然后在后台划掉小米运动健康，再回到 AstroBox 连接手环。",
     "preview": [
       "media/billiard-cover.png",
+      "media/billiard-view.png",
       "media/billiard-screenshot-1.png",
       "media/billiard-screenshot-2.png",
       "media/billiard-screenshot-3.png",
-      "media/billiard-screenshot-4.png",
-      "media/billiard-screenshot-5.png"
+      "media/billiard-screenshot-4.png"
     ],
     "icon": "media/billiard-logo.png",
     "cover": "media/billiard-cover.png",
@@ -35,10 +35,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -62,10 +66,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -89,10 +97,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -116,10 +128,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -143,10 +159,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -170,10 +190,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -197,10 +221,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -224,10 +252,14 @@
       ]
     },
     "xmws3": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -251,10 +283,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -278,10 +314,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -305,10 +345,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -332,10 +376,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -359,10 +407,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -386,10 +438,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -413,10 +469,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
@@ -440,10 +500,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.2.2",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.2.rpk",
-      "versionCode": 5,
+      "version": "1.2.5",
+      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.2.5",
+          "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
+        },
         {
           "version": "1.2.2",
           "content": "- 🚸 显示互连错误详情，并消除虚假的接收失败提示"
