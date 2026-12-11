@@ -3,17 +3,18 @@
     "id": "com.komoridev.billiard",
     "restype": "quick_app",
     "name": "口袋台球",
-    "description": "## 口袋台球\n\n为小米穿戴设备定制的台球游戏，适配胶囊屏、矩形屏和圆屏。八球、追分、练习三种玩法，可以两人共用一台设备对战，也能和电脑对打。\n\n- **瞄准出杆**：球桌上滑动瞄准，按住蓄力，松手出杆\n- **边缘微调**：沿屏幕边缘的弧形轨道滑动，精细调整方向\n- **三种玩法**：\n  - 八球：分花色，清完本组后打进黑八获胜\n  - 追分：按 1-2-3-9 顺序击球，先到 15 分获胜\n  - 练习：一个人随便打，不计胜负\n- **战绩**：双人和人机对局自动记录\n\n> 💡 **激活：** 在 AstroBox 的 Kovela 插件中输入爱发电订单号即可激活。iOS 上小米运动健康会和 AstroBox 抢占手环的蓝牙连接：请打开 iPhone「设置」，找到「小米运动健康」，关闭其中的「蓝牙」权限，然后在后台划掉小米运动健康，再回到 AstroBox 连接手环。",
+    "description": "## 口袋台球\n\n为小米穿戴设备定制的台球游戏，适配胶囊屏、矩形屏和圆屏。支持八球、追分、斯诺克和练习；可以与电脑对打、两人同屏轮流击球，也可以各用一台设备在附近联机。\n\n- **瞄准出杆**：球桌上滑动瞄准，按住蓄力，松手出杆\n- **边缘微调**：沿屏幕边缘的弧形轨道滑动，精细调整方向\n- **三种玩法**：\n  - 八球：分花色，清完本组后打进黑八获胜\n  - 追分：按 1-2-3-9 顺序击球，先到 15 分获胜\n  - 斯诺克：15 红 6 彩，红彩交替再按序清彩，总分高者获胜\n  - 练习：一个人随便打，不计胜负\n- **战绩**：同屏、人机和已完成的联机对局自动记录；联机双方各自保存自己的结果\n\n> 💡 **激活：** 在 AstroBox 的 Kovela 插件中输入爱发电订单号即可激活。iOS 上小米运动健康会和 AstroBox 抢占手环的蓝牙连接：请打开 iPhone「设置」，找到「小米运动健康」，关闭其中的「蓝牙」权限，然后在后台划掉小米运动健康，再回到 AstroBox 连接手环。",
     "preview": [
-      "media/billiard-cover.png",
+      "media/billiard-cover.webp",
       "media/billiard-view.png",
+      "media/billiard-view-s5.png",
       "media/billiard-screenshot-1.png",
       "media/billiard-screenshot-2.png",
       "media/billiard-screenshot-3.png",
       "media/billiard-screenshot-4.png"
     ],
     "icon": "media/billiard-logo.png",
-    "cover": "media/billiard-cover.png",
+    "cover": "media/billiard-cover.webp",
     "author": [
       {
         "name": "KomoriDev",
@@ -28,17 +29,26 @@
       "icon": "chats-circle"
     },
     {
-      "title": "爱发电",
+      "title": "商品链接",
       "url": "https://afdian.com/item/034b2c98b83c11f1a14452540025c377?utm_source=copylink&utm_medium=link",
-      "icon": "link-simple"
+      "icon": "shopping-cart"
+    },
+    {
+      "title": "官网",
+      "url": "https://kovela.komoridevs.icu/",
+      "icon": "globe"
     }
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -66,10 +76,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -97,10 +111,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -128,10 +146,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -159,10 +181,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -190,10 +216,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -221,10 +251,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -252,10 +286,14 @@
       ]
     },
     "xmws3": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -283,10 +321,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -314,10 +356,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -345,10 +391,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -376,10 +426,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -407,10 +461,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -438,10 +496,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -469,10 +531,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
@@ -500,10 +566,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.2.5",
-      "file_name": "downloads/com.komoridev.billiard.release.1.2.5.rpk",
-      "versionCode": 6,
+      "version": "1.3.0",
+      "file_name": "downloads/com.komoridev.billiard.release.1.3.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "- ✨ 新增斯诺克模式\n- ✨ 支持双人联机\n- 💄 重构游戏 UI 和封面"
+        },
         {
           "version": "1.2.5",
           "content": "- ✨ 自由球可在触摸区滑动摆放\n- 🐛 白球撞球后带惯性跟进，不再原地停住\n- 💄 微调区改为贴合屏幕边缘的弧形轨道，蓄力沿弧逆时针显示\n- 💄 胶囊屏与矩形屏顶部只留比分，点击即暂停\n- 💄 暂停、换人、结算改为全屏页\n- 💄 重做关于页，打磨设置、帮助与战绩页\n- 🔥 移除区域不透明度设置"
