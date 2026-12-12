@@ -5,7 +5,7 @@
     "name": "口袋台球",
     "description": "## 口袋台球\n\n为小米穿戴设备定制的台球游戏，适配胶囊屏、矩形屏和圆屏。支持八球、追分、斯诺克和练习；可以与电脑对打、两人同屏轮流击球，也可以各用一台设备在附近联机。\n\n- **瞄准出杆**：球桌上滑动瞄准，按住蓄力，松手出杆\n- **边缘微调**：沿屏幕边缘的弧形轨道滑动，精细调整方向\n- **三种玩法**：\n  - 八球：分花色，清完本组后打进黑八获胜\n  - 追分：按 1-2-3-9 顺序击球，先到 15 分获胜\n  - 斯诺克：15 红 6 彩，红彩交替再按序清彩，总分高者获胜\n  - 练习：一个人随便打，不计胜负\n- **战绩**：同屏、人机和已完成的联机对局自动记录；联机双方各自保存自己的结果\n\n> 💡 **激活：** 在 AstroBox 的 Kovela 插件中输入爱发电订单号即可激活。iOS 上小米运动健康会和 AstroBox 抢占手环的蓝牙连接：请打开 iPhone「设置」，找到「小米运动健康」，关闭其中的「蓝牙」权限，然后在后台划掉小米运动健康，再回到 AstroBox 连接手环。",
     "preview": [
-      "media/billiard-cover.webp",
+      "media/billiard-cover.png",
       "media/billiard-view.png",
       "media/billiard-view-s5.png",
       "media/billiard-screenshot-1.png",
@@ -14,7 +14,7 @@
       "media/billiard-screenshot-4.png"
     ],
     "icon": "media/billiard-logo.png",
-    "cover": "media/billiard-cover.webp",
+    "cover": "media/billiard-cover.png",
     "author": [
       {
         "name": "KomoriDev",
