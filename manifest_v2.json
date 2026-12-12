@@ -37,6 +37,11 @@
       "title": "官网",
       "url": "https://kovela.komoridevs.icu/",
       "icon": "globe"
+    },
+    {
+      "title": "斯诺克排行榜",
+      "url": "https://kovela.komoridevs.icu/rank",
+      "icon": "align-left"
     }
   ],
   "downloads": {
